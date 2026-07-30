@@ -34,3 +34,18 @@ I build systems that go beyond basic CRUD functionality, prioritizing clean arch
 * **GitHub:** [MohdMaaz000](https://github.com/MohdMaaz000)
 
 > *Building backend systems that are secure, scalable, and designed for real-world use.*
+
+---
+
+## 🏆 GitHub Activity
+
+<p align="center">
+    <img alt="Maaz's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=MohdMaaz000&theme=dracula&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true&width=100%"/>
+</p>
+
+<p align="center">
+    <!-- Overall Stats -->
+    <img src="https://github-readme-stats.vercel.app/api?username=MohdMaaz000&theme=transparent&show_icons=true" alt="Mohd Maaz Stats" height="139"/>
+</p>
+
+---
