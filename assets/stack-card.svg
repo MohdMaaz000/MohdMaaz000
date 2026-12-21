@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-label="Technical Stack">
+  <rect width="1200" height="280" rx="14" fill="#0B0F17" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="36" y="40" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" fill="#3B82F6" letter-spacing="1.5">ARCHITECTURE // CORE TECHNICAL STACK</text>
+  <text x="1164" y="40" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#64748B">11 CORE TECHNOLOGIES</text>
+  <line x1="36" y1="54" x2="1164" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Column 1: AI & Agentic Systems -->
+  <g transform="translate(36, 76)">
+    <rect width="356" height="172" rx="10" fill="#111622" stroke="#1E293B"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1">01 / AI &amp; AGENTIC SYSTEMS</text>
+    <line x1="20" y1="42" x2="336" y2="42" stroke="#1E293B"/>
+
+    <g font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#E2E8F0">
+      <rect x="20" y="58" width="94" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="67" y="79" text-anchor="middle">LLMs</text>
+
+      <rect x="124" y="58" width="94" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="171" y="79" text-anchor="middle">RAG</text>
+
+      <rect x="228" y="58" width="108" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="282" y="79" text-anchor="middle">AI Agents</text>
+
+      <rect x="20" y="102" width="144" height="32" rx="6" fill="#0B0F17" stroke="#2563EB" stroke-opacity="0.6"/>
+      <text x="92" y="123" text-anchor="middle" fill="#93C5FD">Pydantic AI</text>
+    </g>
+    <text x="20" y="156" font-family="'Inter', sans-serif" font-size="11" fill="#64748B">Tool-calling, structured outputs &amp; citation grounding</text>
+  </g>
+
+  <!-- Column 2: Backend & Data -->
+  <g transform="translate(422, 76)">
+    <rect width="356" height="172" rx="10" fill="#111622" stroke="#1E293B"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1">02 / BACKEND &amp; VECTOR DATA</text>
+    <line x1="20" y1="42" x2="336" y2="42" stroke="#1E293B"/>
+
+    <g font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#E2E8F0">
+      <rect x="20" y="58" width="148" height="32" rx="6" fill="#0B0F17" stroke="#2563EB" stroke-opacity="0.6"/>
+      <text x="94" y="79" text-anchor="middle" fill="#93C5FD">Python</text>
+
+      <rect x="178" y="58" width="158" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="257" y="79" text-anchor="middle">FastAPI</text>
+
+      <rect x="20" y="102" width="102" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="71" y="123" text-anchor="middle">ChromaDB</text>
+
+      <rect x="130" y="102" width="94" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="177" y="123" text-anchor="middle">Qdrant</text>
+
+      <rect x="232" y="102" width="104" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="284" y="123" text-anchor="middle">PostgreSQL</text>
+    </g>
+    <text x="20" y="156" font-family="'Inter', sans-serif" font-size="11" fill="#64748B">Async APIs, hybrid semantic search &amp; relational schemas</text>
+  </g>
+
+  <!-- Column 3: Automation & Infra -->
+  <g transform="translate(808, 76)">
+    <rect width="356" height="172" rx="10" fill="#111622" stroke="#1E293B"/>
+    <text x="20" y="30" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1">03 / AUTOMATION &amp; INFRA</text>
+    <line x1="20" y1="42" x2="336" y2="42" stroke="#1E293B"/>
+
+    <g font-family="'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#E2E8F0">
+      <rect x="20" y="58" width="148" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="94" y="79" text-anchor="middle">n8n</text>
+
+      <rect x="178" y="58" width="158" height="32" rx="6" fill="#0B0F17" stroke="#283548"/>
+      <text x="257" y="79" text-anchor="middle">Docker</text>
+
+      <rect x="20" y="102" width="316" height="32" rx="6" fill="#0B0F17" stroke="#1E293B"/>
+      <text x="178" y="123" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#94A3B8">REST · Webhooks · CI/CD · Audit Logs</text>
+    </g>
+    <text x="20" y="156" font-family="'Inter', sans-serif" font-size="11" fill="#64748B">Containerized services &amp; fault-tolerant workflows</text>
+  </g>
+</svg>

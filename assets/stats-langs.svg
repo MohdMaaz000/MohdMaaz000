@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 285" width="100%" role="img" aria-label="Programming Language Distribution">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="24" y="58" width="532" height="8" rx="4"/>
+    </clipPath>
+    <clipPath id="aiBarClip">
+      <rect x="38" y="253" width="504" height="6" rx="3"/>
+    </clipPath>
+  </defs>
+  <rect width="580" height="285" rx="12" fill="#0E131D" stroke="#1F2937" stroke-width="1"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="#3B82F6" opacity="0.85"/>
+  <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1.2">DISTRIBUTION // GITHUB LINGUIST</text>
+  <text x="556" y="32" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">ALL NON-FORK REPOS</text>
+  <line x1="24" y1="45" x2="556" y2="45" stroke="#1E293B"/>
+
+  <!-- Overall Account Proportional Bar -->
+  <g clip-path="url(#langBarClip)">
+    <rect x="24.00" y="58" width="190.46" height="8" fill="#3B82F6"/>
+    <rect x="214.46" y="58" width="59.05" height="8" fill="#93C5FD"/>
+    <rect x="273.51" y="58" width="26.60" height="8" fill="#CBD5E1"/>
+    <rect x="300.11" y="58" width="17.56" height="8" fill="#94A3B8"/>
+    <rect x="317.66" y="58" width="236.21" height="8" fill="#60A5FA"/>
+    <rect x="553.87" y="58" width="2.13" height="8" fill="#334155"/>
+  </g>
+
+  <!-- Primary Language Card: Python (Visually Dominant) -->
+  <g transform="translate(24, 76)">
+    <rect width="532" height="56" rx="8" fill="#111827" stroke="#2563EB" stroke-opacity="0.8" stroke-width="1.2"/>
+    <circle cx="18" cy="22" r="5.5" fill="#3B82F6"/>
+    <text x="32" y="27" font-family="'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Python</text>
+    <rect x="106" y="13" width="70" height="18" rx="4" fill="#0B1528" stroke="#2563EB" stroke-opacity="0.8"/>
+    <text x="141" y="25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#60A5FA" letter-spacing="0.8">PRIMARY</text>
+    <text x="516" y="27" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#60A5FA">35.8%</text>
+    <rect x="14" y="40" width="504" height="5" rx="2.5" fill="#0B0F17"/>
+    <rect x="14" y="40" width="180.4" height="5" rx="2.5" fill="#3B82F6"/>
+  </g>
+
+  <!-- Secondary Language Cards -->
+  <g transform="translate(24, 142)">
+    <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
+    <circle cx="14" cy="14" r="3.8" fill="#93C5FD"/>
+    <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">JavaScript</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">11.1%</text>
+  </g>
+  <g transform="translate(204, 142)">
+    <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
+    <circle cx="14" cy="14" r="3.8" fill="#CBD5E1"/>
+    <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">HTML</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">5.0%</text>
+  </g>
+  <g transform="translate(384, 142)">
+    <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
+    <circle cx="14" cy="14" r="3.8" fill="#94A3B8"/>
+    <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">CSS</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">3.3%</text>
+  </g>
+  <g transform="translate(24, 178)">
+    <rect width="262" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
+    <circle cx="14" cy="14" r="3.8" fill="#60A5FA"/>
+    <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">TypeScript</text>
+    <text x="251" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">44.4%</text>
+  </g>
+  <g transform="translate(294, 178)">
+    <rect width="262" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
+    <circle cx="14" cy="14" r="3.8" fill="#334155"/>
+    <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">Other</text>
+    <text x="251" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">0.4%</text>
+  </g>
+
+  <!-- Separate Selected AI Projects Breakdown -->
+  <rect x="24" y="218" width="532" height="52" rx="8" fill="#0B0F17" stroke="#1E293B"/>
+  <text x="38" y="236" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#94A3B8" letter-spacing="0.7">SELECTED AI PROJECTS (RAG &amp; SEARCH)</text>
+  <text x="542" y="236" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#CBD5E1">Python 83.2% · Jupyter 15.3% · Other 1.5%</text>
+  <g clip-path="url(#aiBarClip)">
+    <rect x="38" y="253" width="419.3" height="6" fill="#3B82F6"/>
+    <rect x="457.3" y="253" width="77.3" height="6" fill="#64748B"/>
+    <rect x="534.6" y="253" width="7.4" height="6" fill="#334155"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="100%" role="img" aria-label="Approval Workflow Automation">
+  <rect width="580" height="210" rx="12" fill="#0E131D" stroke="#1F2937" stroke-width="1"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="#3B82F6" opacity="0.85"/>
+
+  <!-- Top Row -->
+  <text x="24" y="34" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA">03 // ORCHESTRATION &amp; AUDIT</text>
+  <text x="556" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8">★ 3 · n8n Workflows</text>
+
+  <!-- Title -->
+  <text x="24" y="68" font-family="'Inter', 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Approval Workflow Automation</text>
+
+  <!-- Description -->
+  <text x="24" y="96" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">Modular n8n workflow orchestration enabling decision flows, async</text>
+  <text x="24" y="115" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">processing, secure API execution, audit logging &amp; fault tolerance.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="138" x2="556" y2="138" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stack Pills -->
+  <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#CBD5E1">
+    <rect x="24" y="154" width="54" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="51" y="172" text-anchor="middle">n8n</text>
+    <rect x="86" y="154" width="84" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="128" y="172" text-anchor="middle">Webhooks</text>
+    <rect x="178" y="154" width="92" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="224" y="172" text-anchor="middle">Audit Log</text>
+    <rect x="278" y="154" width="66" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="311" y="172" text-anchor="middle">Async</text>
+  </g>
+  <text x="556" y="172" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="#60A5FA">View Repo →</text>
+</svg>

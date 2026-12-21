@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 210" width="100%" role="img" aria-label="Semantic Product Search">
+  <rect width="580" height="210" rx="12" fill="#0E131D" stroke="#1F2937" stroke-width="1"/>
+  <rect x="0" y="0" width="580" height="3" rx="1.5" fill="#3B82F6" opacity="0.85"/>
+
+  <!-- Top Row -->
+  <text x="24" y="34" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA">04 // VECTOR SIMILARITY ENGINE</text>
+  <text x="556" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8">★ 3 · Python</text>
+
+  <!-- Title -->
+  <text x="24" y="68" font-family="'Inter', 'Segoe UI', sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">Semantic Product Search</text>
+
+  <!-- Description -->
+  <text x="24" y="96" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">Dense vector embedding &amp; semantic retrieval pipeline for natural</text>
+  <text x="24" y="115" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">language product discovery, ranking, and intent-aware matching.</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="138" x2="556" y2="138" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Stack Pills -->
+  <g font-family="'JetBrains Mono', monospace" font-size="11" fill="#CBD5E1">
+    <rect x="24" y="154" width="68" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="58" y="172" text-anchor="middle">Python</text>
+    <rect x="100" y="154" width="96" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="148" y="172" text-anchor="middle">Embeddings</text>
+    <rect x="204" y="154" width="88" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="248" y="172" text-anchor="middle">Vector DB</text>
+    <rect x="300" y="154" width="52" height="28" rx="6" fill="#111827" stroke="#283548"/>
+    <text x="326" y="172" text-anchor="middle">NLP</text>
+  </g>
+  <text x="556" y="172" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="#60A5FA">View Repo →</text>
+</svg>
