@@ -89,8 +89,8 @@
     <rect x="0" y="128" width="520" height="1.5" fill="url(#accentLine)"/>
 
     <!-- Concise Focus Statement -->
-    <text x="0" y="156" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="14" fill="#94A3B8" letter-spacing="0.2">
-      Designing production LLM pipelines, vector retrieval architectures, and fault-tolerant automation.
+    <text x="0" y="156" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8" letter-spacing="0.15">
+      AI Engineer focused on LLM-powered systems, RAG pipelines, AI agents &amp; scalable Python backends.
     </text>
   </g>
 </svg>

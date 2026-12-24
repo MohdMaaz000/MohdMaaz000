@@ -1,37 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 285" width="100%" role="img" aria-label="GitHub Overview Statistics">
-  <rect width="580" height="285" rx="12" fill="#0E131D" stroke="#1F2937" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 295" width="100%" role="img" aria-label="GitHub Overview Statistics">
+  <rect width="580" height="295" rx="12" fill="#0E131D" stroke="#1F2937" stroke-width="1"/>
   <rect x="0" y="0" width="580" height="3" rx="1.5" fill="#3B82F6" opacity="0.85"/>
-  <text x="24" y="34" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1.2">TELEMETRY // ACCOUNT OVERVIEW</text>
-  <text x="556" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">SYNCED 2026-12-24 UTC</text>
-  <line x1="24" y1="48" x2="556" y2="48" stroke="#1E293B"/>
-  <g transform="translate(24, 74)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">PUBLIC REPOS</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">23</text>
+  <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#60A5FA" letter-spacing="1.2">TELEMETRY // ACCOUNT OVERVIEW</text>
+  <text x="556" y="32" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">UPDATED 2026-12-24 19:51 UTC</text>
+  <line x1="24" y1="45" x2="556" y2="45" stroke="#1E293B"/>
+  <g transform="translate(24, 70)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">PUBLIC REPOS</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">23</text>
   </g>
-  <g transform="translate(204, 74)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">CONTRIBUTIONS (1Y)</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#60A5FA">309</text>
+  <g transform="translate(204, 70)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">CONTRIBUTIONS (1Y)</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#60A5FA">309</text>
   </g>
-  <g transform="translate(384, 74)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">STARS RECEIVED</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#60A5FA">50</text>
+  <g transform="translate(384, 70)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">STARS RECEIVED (OWNED)</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#60A5FA">53</text>
   </g>
-  <g transform="translate(24, 168)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">PULL REQUESTS</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">3</text>
+  <g transform="translate(24, 160)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">PULL REQUESTS</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">3</text>
   </g>
-  <g transform="translate(204, 168)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">ISSUES OPENED</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">10</text>
+  <g transform="translate(204, 160)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">ISSUES OPENED</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#F8FAFC">10</text>
   </g>
-  <g transform="translate(384, 168)">
-    <rect width="168" height="78" rx="8" fill="#111827" stroke="#1E293B"/>
-    <text x="14" y="26" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">ACCOUNT</text>
-    <text x="14" y="57" font-family="'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">@MohdMaaz000</text>
+  <g transform="translate(384, 160)">
+    <rect width="168" height="76" rx="8" fill="#111827" stroke="#1E293B"/>
+    <text x="14" y="25" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">ACCOUNT</text>
+    <text x="14" y="56" font-family="'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">@MohdMaaz000</text>
   </g>
+  <text x="24" y="276" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#64748B">Contribution window: 2025-12-21 to 2026-12-24 · Stars received exclude starred-by-me &amp; forks.</text>
 </svg>

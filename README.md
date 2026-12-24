@@ -3,12 +3,15 @@
 <!-- Hero Header -->
 <img src="./assets/maaz-header.svg" alt="Mohammad Maaz — AI Engineer" width="100%" />
 
-<br />
+<p align="center">
+  <sub>AI Engineer focused on building intelligent applications, LLM-powered systems, RAG pipelines, AI agents and scalable Python backends.</sub>
+</p>
 
 <!-- Social Links -->
 <p align="center">
-  <a href="https://github.com/MohdMaaz000/Maaz-Portfolio">
-    <img src="./assets/social-portfolio.svg" alt="Portfolio" width="190" />
+  <!-- PLACEHOLDER: Maaz-Portfolio is currently a repository without a deployed GitHub Pages/homepage URL. Replace href below once deployed. -->
+  <a href="https://github.com/MohdMaaz000/Maaz-Portfolio#portfolio-url-placeholder">
+    <img src="./assets/social-portfolio.svg" alt="Portfolio (Deploy Pending)" width="190" />
   </a>
   &nbsp;&nbsp;
   <a href="https://linkedin.com/in/mohd-maaz-ooo/">

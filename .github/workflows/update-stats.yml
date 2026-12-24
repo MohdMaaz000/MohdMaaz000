@@ -24,7 +24,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python scripts/update_stats.py
+        run: |
+          if ! python scripts/generate-stats.py; then
+            echo "::error::Failed to generate GitHub telemetry SVGs from API."
+            exit 1
+          fi
 
       - name: Commit and push updated stats SVGs
         run: |
