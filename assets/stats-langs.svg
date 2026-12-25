@@ -15,12 +15,12 @@
 
   <!-- Overall Account Proportional Bar -->
   <g clip-path="url(#langBarClip)">
-    <rect x="24.00" y="58" width="213.52" height="8" fill="#3B82F6"/>
-    <rect x="237.52" y="58" width="169.90" height="8" fill="#60A5FA"/>
-    <rect x="407.43" y="58" width="59.75" height="8" fill="#93C5FD"/>
-    <rect x="467.17" y="58" width="55.37" height="8" fill="#CBD5E1"/>
-    <rect x="522.54" y="58" width="27.42" height="8" fill="#94A3B8"/>
-    <rect x="549.96" y="58" width="6.04" height="8" fill="#334155"/>
+    <rect x="24.00" y="58" width="215.87" height="8" fill="#3B82F6"/>
+    <rect x="239.87" y="58" width="168.65" height="8" fill="#60A5FA"/>
+    <rect x="408.52" y="58" width="59.31" height="8" fill="#93C5FD"/>
+    <rect x="467.83" y="58" width="54.96" height="8" fill="#CBD5E1"/>
+    <rect x="522.79" y="58" width="27.22" height="8" fill="#94A3B8"/>
+    <rect x="550.01" y="58" width="5.99" height="8" fill="#334155"/>
   </g>
 
   <!-- Primary Featured Language Card: Python -->
@@ -30,9 +30,9 @@
     <text x="32" y="27" font-family="'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Python</text>
     <rect x="106" y="13" width="70" height="18" rx="4" fill="#0B1528" stroke="#2563EB" stroke-opacity="0.8"/>
     <text x="141" y="25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#60A5FA" letter-spacing="0.8">PRIMARY</text>
-    <text x="516" y="27" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#60A5FA">40.1%</text>
+    <text x="516" y="27" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="700" fill="#60A5FA">40.6%</text>
     <rect x="14" y="40" width="504" height="5" rx="2.5" fill="#0B0F17"/>
-    <rect x="14" y="40" width="202.3" height="5" rx="2.5" fill="#3B82F6"/>
+    <rect x="14" y="40" width="204.5" height="5" rx="2.5" fill="#3B82F6"/>
   </g>
 
   <!-- Secondary Sorted Language Cards -->
@@ -40,25 +40,25 @@
     <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
     <circle cx="14" cy="14" r="3.8" fill="#60A5FA"/>
     <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">TypeScript</text>
-    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">31.9%</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">31.7%</text>
   </g>
   <g transform="translate(204, 140)">
     <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
     <circle cx="14" cy="14" r="3.8" fill="#93C5FD"/>
     <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">JavaScript</text>
-    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">11.2%</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">11.1%</text>
   </g>
   <g transform="translate(384, 140)">
     <rect width="172" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
     <circle cx="14" cy="14" r="3.8" fill="#CBD5E1"/>
     <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">HTML</text>
-    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">10.4%</text>
+    <text x="161" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">10.3%</text>
   </g>
   <g transform="translate(24, 174)">
     <rect width="262" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
     <circle cx="14" cy="14" r="3.8" fill="#94A3B8"/>
     <text x="25" y="18" font-family="'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">CSS</text>
-    <text x="251" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">5.2%</text>
+    <text x="251" y="18" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">5.1%</text>
   </g>
   <g transform="translate(294, 174)">
     <rect width="262" height="28" rx="6" fill="#111827" stroke="#1E293B"/>
